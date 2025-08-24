@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مجمع نيقية الأول</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>✨ مجمع نيقية الأول – شرح مبسّط جدًا ✨</h1>
+      <nav class="buttons">
+        <a href="#what">ما هو؟</a>
+        <a href="#where">المكان</a>
+        <a href="#why">الأسباب</a>
+        <a href="#heresy">البدعة</a>
+        <a href="#events">ما حدث</a>
+        <a href="#creed">قانون الإيمان</a>
+        <a href="#decisions">قرارات</a>
+        <a href="#people">شخصيات</a>
+        <a href="#importance">الأهمية</a>
+        <a href="#summary">الملخص</a>
+        <a href="index.html">home</a>
+        <button id="mode-toggle">🌙</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="what" class="card"><h2>🏛 ما هو مجمع نيقية؟</h2><p>أول مجمع مسكوني في تاريخ الكنيسة، سنة 325 م، لمواجهة مشاكل كبيرة في العقيدة.</p></section>
+      <section id="where" class="card"><h2>📍 فين اتعمل المجمع؟</h2><p>في نيقية - تركيا حاليًا، واسمها الحديث إزنيق.</p></section>
+      <section id="why" class="card"><h2>😮 ليه اتعمل المجمع؟</h2><ul><li>للرد على الآريوسية.</li><li>تحديد العقيدة.</li><li>توحيد موعد القيامة.</li><li>وضع قانون إيمان.</li></ul></section>
+      <section id="heresy" class="card"><h2>🤔 يعني إيه الآريوسية؟</h2><p>بدعة بتقول إن المسيح مخلوق، وده ضد الإيمان المسيحي اللي بيقول إن الابن مساوي للآب.</p></section>
+      <section id="events" class="card"><h2>⚔ إيه اللي حصل؟</h2><p>318 أسقف اجتمعوا، وحرّموا تعليم آريوس، وكتبوا قانون الإيمان النيقاوي.</p></section>
+      <section id="creed" class="card"><h2>📜 قانون الإيمان النيقاوي</h2><p>"يسوع المسيح هو ابن الله... إله حق من إله حق... مولود غير مخلوق..."</p></section>
+      <section id="decisions" class="card"><h2>🎯 قرارات تانية</h2><ul><li>قوانين للانضباط الكنسي.</li><li>تحديد مبدئي لتاريخ القيامة.</li><li>بداية تنظيم الكنيسة عالميًا.</li></ul></section>
+      <section id="people" class="card"><h2>💬 أهم الشخصيات</h2><ul><li>أثناسيوس الرسولي.</li><li>آريوس.</li><li>القديس نيقولاوس.</li></ul></section>
+      <section id="importance" class="card"><h2>⏳ أهمية المجمع</h2><p>ثبّت العقيدة، كتب أول قانون إيمان، ووحّد الكنيسة ضد الانقسام.</p></section>
+      <section id="summary" class="card"><h2>🧠 ملخص</h2><ul><li>السنة: 325 م</li><li>المكان: نيقية</li><li>الحضور: 318 أسقف</li><li>البدعة: الآريوسية</li><li>النتيجة: قانون الإيمان وحرمان آريوس</li></ul></section>
+    </main>
+  </div>
+
+  <script>
+    const toggleBtn = document.getElementById('mode-toggle');
+    toggleBtn.onclick = () => {
+      document.body.classList.toggle('dark');
+      toggleBtn.textContent = document.body.classList.contains('dark') ? '☀️' : '🌙';
+    };
+  </script>
+  <footer style="text-align:center; margin-top:20px; font-size:14px; color:#777;">
+  © 2025 Karas Wael Zaki. All rights reserved.
+</footer>
+</body>
+</html>

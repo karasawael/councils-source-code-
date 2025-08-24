@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>مجمع أفسس</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<div class="container">
+    <header>
+    <h1>✨ مجمع أفسس – شرح مبسّط ✨</h1>
+    <nav class="buttons">
+        <a href="#what">ما هو؟</a>
+        <a href="#where">المكان</a>
+        <a href="#why">الأسباب</a>
+        <a href="#heresy">البدع</a>
+        <a href="#events">ما حدث</a>
+        <a href="#creed">قانون الإيمان</a>
+        <a href="#decisions">قرارات</a>
+        <a href="#people">شخصيات</a>
+        <a href="#importance">الأهمية</a>
+        <a href="#summary">الملخص</a>
+        <a href="index.html">home</a>
+        <button id="mode-toggle">🌙</button>
+    </nav>
+    </header>
+
+    <main>
+    <section id="what" class="card"><h2>🏛 ما هو مجمع أفسس؟</h2><p>المجمع المسكوني الثالث، انعقد سنة 431م للرد على هرطقة نسطور.</p></section>
+    <section id="where" class="card"><h2>📍 فين اتعمل؟</h2><p>في مدينة أفسس، وهي مدينة مهمة في آسيا الصغرى (تركيا حاليًا).</p></section>
+    <section id="why" class="card"><h2>😮 ليه اتعمل؟</h2><ul><li>للرد على تعاليم نسطور اللي بينكر إن العذراء والدة الإله.</li><li>لتثبيت الإيمان باتحاد اللاهوت والناسوت في شخص واحد.</li></ul></section>
+    <section id="heresy" class="card"><h2>🔥 البدع اللي ظهرت</h2><ul><li>نسطور: كان بيقول إن المسيح شخصين، واحد إله وواحد إنسان.</li><li>رفض لقب "والدة الإله" عن العذراء.</li></ul></section>
+    <section id="events" class="card"><h2>⚔ اللي حصل</h2><p>ترأسه القديس كيرلس الكبير. نسطور رفض الحضور، وتمت إدانته وحرمه.</p></section>
+    <section id="creed" class="card"><h2>📜 قانون الإيمان</h2><p>أكد المجمع على نفس قانون الإيمان النيقاوي القسطنطيني بدون زيادة.</p></section>
+    <section id="decisions" class="card"><h2>📌 قرارات</h2><ul><li>حرم نسطور وتعاليمه.</li><li>تأكيد لقب "والدة الإله" للعذراء مريم.</li><li>رفض أي إضافة على قانون الإيمان.</li></ul></section>
+    <section id="people" class="card"><h2>👤 شخصيات مهمة</h2><ul><li>القديس كيرلس الكبير.</li><li>نسطور (المطرود).</li><li>القديس يوحنا الأنطاكي (بعد التصالح).</li></ul></section>
+    <section id="importance" class="card"><h2>📈 أهمية المجمع</h2><p>ثبت عقيدة التجسد ولقب والدة الإله، ورفض الانقسام بين طبيعتي المسيح.</p></section>
+    <section id="summary" class="card"><h2>🧠 ملخص</h2><ul><li>السنة: 431م</li><li>المكان: أفسس</li><li>البدعة: النسطورية</li><li>الحكم: حرمان نسطور</li></ul></section>
+    </main>
+</div>
+
+<script>
+    const toggleBtn = document.getElementById('mode-toggle');
+    toggleBtn.onclick = () => {
+    document.body.classList.toggle('dark');
+    toggleBtn.textContent = document.body.classList.contains('dark') ? '☀️' : '🌙';
+    };
+</script>
+
+</body>
+<footer style="text-align:center; margin-top:20px; font-size:14px; color:#777;">
+    © 2025 Karas Wael Zaki. All rights reserved.
+</footer>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مجمع القسطنطينية الأول</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>✨ مجمع القسطنطينية الأول – شرح مبسّط ✨</h1>
+      <nav class="buttons">
+        <a href="#what">ما هو؟</a>
+        <a href="#where">المكان</a>
+        <a href="#why">الأسباب</a>
+        <a href="#heresy">البدع</a>
+        <a href="#events">ما حدث</a>
+        <a href="#creed">قانون الإيمان</a>
+        <a href="#decisions">قرارات</a>
+        <a href="#people">شخصيات</a>
+        <a href="#importance">الأهمية</a>
+        <a href="#summary">الملخص</a>
+        <a href="index.html">home</a>
+        <button id="mode-toggle">🌙</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="what" class="card"><h2>🏛 ما هو مجمع القسطنطينية؟</h2><p>ثاني مجمع مسكوني سنة 381م، لتثبيت الإيمان ضد البدع الجديدة.</p></section>
+      <section id="where" class="card"><h2>📍 فين اتعمل؟</h2><p>في القسطنطينية، عاصمة الإمبراطورية البيزنطية (اسطنبول حاليًا).</p></section>
+      <section id="why" class="card"><h2>😮 ليه اتعمل؟</h2><ul><li>لمواجهة البدع الجديدة بعد نيقية.</li><li>توضيح الإيمان بالروح القدس.</li></ul></section>
+      <section id="heresy" class="card"><h2>🔥 البدع اللي ظهرت</h2><ul><li>المقدونيين: بينكروا ألوهية الروح القدس.</li><li>الأبوليناريين: بيقولوا المسيح ملهوش نفس بشرية.</li></ul></section>
+      <section id="events" class="card"><h2>⚔ اللي حصل</h2><p>اجتمع 150 أسقف، وأكدوا التعليم النيقاوي وأضافوا الروح القدس لقانون الإيمان.</p></section>
+      <section id="creed" class="card"><h2>📜 قانون الإيمان</h2><p>أُضيف "نؤمن بالروح القدس..." لتكتمل العقيدة الثالوثية.</p></section>
+      <section id="decisions" class="card"><h2>📌 قرارات</h2><ul><li>تجديد قانون نيقية.</li><li>تأكيد لاهوت الروح القدس.</li></ul></section>
+      <section id="people" class="card"><h2>👤 شخصيات مهمة</h2><ul><li>القديس غريغوريوس النازيانزي.</li><li>القديس باسيل الكبير.</li></ul></section>
+      <section id="importance" class="card"><h2>📈 أهمية المجمع</h2><p>ثبّت العقيدة ضد بدع جديدة وأكمل قانون الإيمان.</p></section>
+      <section id="summary" class="card"><h2>🧠 ملخص</h2><ul><li>السنة: 381م</li><li>المكان: القسطنطينية</li><li>الحضور: 150 أسقف</li><li>الإضافة: الروح القدس لقانون الإيمان</li></ul></section>
+    </main>
+  </div>
+
+  <script>
+    const toggleBtn = document.getElementById('mode-toggle');
+    toggleBtn.onclick = () => {
+      document.body.classList.toggle('dark');
+      toggleBtn.textContent = document.body.classList.contains('dark') ? '☀️' : '🌙';
+    };
+  </script>
+
+</body>
+<footer style="text-align:center; margin-top:20px; font-size:14px; color:#777;">
+    © 2025 Karas Wael Zaki. All rights reserved.
+</footer>
+
+</html>
+
