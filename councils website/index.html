@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المجامع المسكونية</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="photos/karas.png">
+</head>
+<body>
+  <header>
+    <h1>المجامع المسكونية الثلاثة</h1>
+    <label class="mode-switch">
+      <input type="checkbox" id="toggleMode"> 🌗
+    </label>
+  </header>
+
+  <main class="cards">
+    <section class="card">
+      <img src="photos/first-council-of-nicea-icon-cff8ff.jpg" alt="مجمع نيقية">
+      <h2>مجمع نيقية الأول (325م)</h2>
+      <p>أول مجمع مسكوني اجتمع فيه الأساقفة للرد على بدعة آريوس وتحديد العقيدة.</p>
+      <a href="nicaea.html">اقرأ المزيد</a>
+    </section>
+
+    <section class="card">
+      <img src="photos/Council_of_Constantinople_381-stavropoleos_church.jpg" alt="مجمع القسطنطينية">
+      <h2>مجمع القسطنطينية الأول (381م)</h2>
+      <p>المجمع الثاني لمواجهة إنكار ألوهية الروح القدس واستكمال قانون الإيمان.</p>
+      <a href="constantinople.html">اقرأ المزيد</a>
+    </section>
+
+    <section class="card">
+      <img src="photos/third-ecumenical-council-of-ephesus-1876.jpg!Large.jpg" alt="مجمع أفسس">
+      <h2>مجمع أفسس (431م)</h2>
+      <p>حسم قضية تعليم نسطور وأكد لقب "والدة الإله" للعذراء مريم.</p>
+      <a href="ephesus.html">اقرأ المزيد</a>
+    </section>
+  </main>
+<footer style="text-align:center; margin-top:20px; font-size:14px; color:#777;">
+  © 2025 Karas Wael Zaki. All rights reserved.
+</footer>
+
+
+  <script>
+    const toggle = document.getElementById('toggleMode');
+    toggle.addEventListener('change', () => {
+      document.body.classList.toggle('dark');
+    });
+  </script>
+</body>
+</html>
+
+
+
